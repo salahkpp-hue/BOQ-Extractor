@@ -1,0 +1,11 @@
+BOQ-Extractor/
+│
+├── app.py
+├── boq_extractor.py
+├── requirements.txt
+├── README.md
+├── LICENSE
+├── .gitignore
+│
+└── assets/
+    └── .gitkeep
